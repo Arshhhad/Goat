@@ -35,7 +35,7 @@ img{display:block;max-width:100%;height:auto}
 
 /* Primary navigation */
 .mast{position:relative;z-index:10;background:var(--paper);border-bottom:1px solid var(--hairline);color:var(--ink)}
-.mast.enhanced{position:sticky;top:0;background:rgba(248,246,239,.97)}
+.mast.enhanced{position:sticky;top:0;background:var(--paper)}
 .bar,nav,.actions,.btn,.metrics a,.ledger-top,.sample-title,.colophon,.contacts{display:flex;align-items:center}
 .bar,.ledger-top,.sample-title,.colophon{justify-content:space-between}
 .bar{min-height:4.95rem;gap:1rem}
@@ -162,13 +162,13 @@ footer .wrap{padding-top:clamp(4rem,7.8vw,7rem)}
 footer h2+p{margin-top:1.15rem;max-width:52ch}
 .contacts{gap:.85rem 2.7rem;flex-wrap:wrap;margin:2rem 0 4.6rem;color:var(--paper)}
 .contacts span{color:var(--peach)}
-.colophon{padding-block:1.55rem;border-top:1px solid #456466;font-size:.88rem;gap:1rem;flex-wrap:wrap}
+.colophon a,.textlink,.contacts a{min-height:44px;display:inline-flex;align-items:center}
+.colophon{padding-block:1rem;border-top:1px solid #456466;font-size:.88rem;gap:1rem;flex-wrap:wrap}
 
 @media(hover:hover){
   .btn:hover{transform:translateY(-2px)}
   .solid:hover{background:var(--dark)}
   .outline:hover{background:#e4ede4}
-  .photo:hover .star{transform:rotate(75deg)}
   .metrics a:hover strong,.cases summary:hover span:nth-child(2){color:var(--rust)}
   .metrics a:hover i{transform:translate(.12rem,.16rem)}
   .toolkit summary:hover,.contacts a:hover,.ledger summary:hover,.colophon a:hover{color:var(--peach)}
@@ -187,9 +187,10 @@ footer h2+p{margin-top:1.15rem;max-width:52ch}
   .bar{min-height:4.4rem;flex-wrap:wrap;gap:0}
   .wordmark{font-size:2rem;padding-block:.85rem}
   #navigation{width:100%;flex-wrap:wrap;gap:0 1.3rem;justify-content:flex-start;padding-bottom:.85rem}
-  .enhanced #navigation{position:absolute;top:100%;left:0;display:grid;gap:0;background:var(--paper);border-block:1px solid var(--hairline);box-shadow:0 1.3rem 2rem #10333812;padding:.35rem 5% 1rem;max-height:calc(100vh - 4.5rem);max-height:calc(100dvh - 4.5rem);overflow-y:auto;overscroll-behavior:contain}
+  .enhanced #navigation{position:absolute;top:100%;left:0;display:grid;grid-template-columns:minmax(0,1fr);justify-content:stretch;gap:0;background:var(--paper);border-block:1px solid var(--hairline);box-shadow:0 1.3rem 2rem #10333812;padding:.35rem 5% 1rem;max-height:calc(100vh - 4.5rem);max-height:calc(100dvh - 4.5rem);overflow-y:auto;overscroll-behavior:contain}
   .enhanced #navigation a,.enhanced #navigation .talk{display:block;border:0;border-bottom:1px solid var(--hairline);border-radius:0;padding:.85rem 0;font-size:1.05rem}
   .enhanced #navigation .talk{border:0}
+  .enhanced #navigation a:focus-visible{outline-offset:-2px}
   .hero-copy .label{font-size:.69rem;letter-spacing:.1em}
   .lead{font-size:1.43rem}
   .btn{font-size:.92rem;padding:.68rem 1rem;min-height:3rem}
@@ -246,6 +247,29 @@ footer h2+p{margin-top:1.15rem;max-width:52ch}
   .sample,.ledger{padding:1rem}
   .selectors button{line-height:1.2}
   .contacts{font-size:.94rem}
+}
+/* Keep every section visible. Motion is a short enhancement and never gates content. */
+@keyframes settle{from{opacity:.55;transform:translateY(.48rem)}to{opacity:1;transform:none}}
+@keyframes frame-in{from{transform:translate3d(3%,1%,0) rotateY(-6deg)}to{transform:none}}
+@keyframes menu-in{from{opacity:.65;transform:translateY(-.38rem)}to{opacity:1;transform:none}}
+@keyframes sweep{from{transform:scaleX(.35)}to{transform:scaleX(1)}}
+@media screen and (prefers-reduced-motion:no-preference){
+  .hero-copy{animation:settle .5s cubic-bezier(.22,1,.36,1)}
+  .headshot{perspective:1150px}
+  .photo{transform-style:preserve-3d;isolation:auto;animation:frame-in .65s cubic-bezier(.22,1,.36,1);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .45s cubic-bezier(.2,.76,.28,1)}
+  .photo:before{transform:translate3d(4.6%,3.7%,-14px);box-shadow:0 .75rem 1.6rem -.95rem #1033384d}
+  .arcs{transform:translateZ(-36px);pointer-events:none}
+  .star{transform:translateZ(32px);pointer-events:none}
+  .photo.is-tilted{transition-duration:.18s}
+  .photo.is-tilted .star{transform:translateZ(36px) rotate(36deg)}
+  .sample :is(#inputs,#review):not([hidden]),details[open]>:not(summary){animation:settle .28s ease-out}
+  .metrics a,.contacts a,.cases summary span,.btn,.selectors button{transition:color .18s,background-color .18s,transform .22s,box-shadow .2s}
+  .selectors button:active,.btn:active{transform:scale(.98)}
+  .track{transform-origin:left}
+  .track.in-view{animation:sweep .55s cubic-bezier(.22,1,.36,1)}
+}
+@media screen and (max-width:55em) and (prefers-reduced-motion:no-preference){
+  .enhanced #navigation:not([hidden]){animation:menu-in .2s ease-out}
 }
 @media(prefers-reduced-motion:reduce){
   :root{scroll-behavior:auto}

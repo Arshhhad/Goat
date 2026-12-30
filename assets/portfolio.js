@@ -62,4 +62,44 @@
   }
   window.addEventListener('hashchange', followFragment);
   followFragment();
+
+  // Animate only the decorative layers. No sensors or scroll interception.
+  const motion = window.matchMedia('(prefers-reduced-motion: no-preference)');
+  const frame = document.querySelector('.headshot');
+  const portrait = frame.querySelector('.photo');
+  let pending = 0;
+  function resetDepth() {
+    cancelAnimationFrame(pending);
+    pending = 0;
+    portrait.classList.remove('is-tilted');
+    portrait.style.removeProperty('--rx');
+    portrait.style.removeProperty('--ry');
+  }
+  frame.addEventListener('pointermove', event => {
+    if (!motion.matches || event.pointerType !== 'mouse' || pending) return;
+    pending = requestAnimationFrame(() => {
+      pending = 0;
+      const bounds = frame.getBoundingClientRect();
+      const x = (event.clientX - bounds.left) / bounds.width - .5;
+      const y = (event.clientY - bounds.top) / bounds.height - .5;
+      portrait.classList.add('is-tilted');
+      portrait.style.setProperty('--rx', (-5 * y).toFixed(2) + 'deg');
+      portrait.style.setProperty('--ry', (8 * x).toFixed(2) + 'deg');
+    });
+  });
+  frame.addEventListener('pointerleave', resetDepth);
+  frame.addEventListener('pointercancel', resetDepth);
+  window.addEventListener('blur', resetDepth);
+  if (motion.addEventListener) motion.addEventListener('change', resetDepth);
+  else motion.addListener(resetDepth);
+  if ('IntersectionObserver' in window) {
+    const once = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        if (motion.matches) entry.target.classList.add('in-view');
+        once.unobserve(entry.target);
+      });
+    });
+    once.observe(document.querySelector('.track'));
+  }
 })();
