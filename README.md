@@ -1,165 +1,49 @@
-<div align="center">
+# Arshad Khan · Enterprise legal technology
 
-<img src="./og-image.png" alt="Arshad Khan — Enterprise SaaS Delivery Portfolio" width="100%" />
+I’m a Professional Services Consultant I at Mitratech. I lead TeamConnect upgrades for enterprise legal teams, from planning and user acceptance testing through production rollout and handover.
 
-# Arshad Khan — Enterprise SaaS Delivery Portfolio
+[View my portfolio](https://arshhhad.github.io/Goat/) · [Download my résumé (PDF)](./Arshad-Khan-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/arshad-khan-a5bb51229/) · [Email](mailto:arshad.job255@gmail.com)
 
-### Turning complex enterprise change into controlled delivery.
+## Delivery experience
 
-A personal portfolio showcasing my experience in enterprise SaaS delivery, upgrade leadership, client advisory, validation, cross-functional coordination and practical AI-driven innovation.
+- **15+ production go-lives** across TeamConnect 7.x and 8.0.
+- **Nine concurrent upgrades** managed across client IT, project management and technical teams.
+- **Two delivery teams** adopted my AI-assisted Upgrade Daily Brief.
 
-[**View Live Portfolio →**](https://arshhhad.github.io/Goat/)
+## Selected work
 
-</div>
+| Example | What I did |
+| --- | --- |
+| [Day-one validation](https://arshhhad.github.io/Goat/#validation) | Documented 17 checks. When invoice creation failed, I identified the two checks it blocked and documented a retest sequence. |
+| [Environment refresh](https://arshhhad.github.io/Goat/#refresh) | Wrote backup and restore guidance and introduced design comparisons to flag unintended changes. |
+| [Integration readiness](https://arshhhad.github.io/Goat/#integrations) | Investigated a search indexing issue with Hosting and resolved a separate file-transfer problem after a refresh. |
+| [Product escalation](https://arshhhad.github.io/Goat/#escalation) | Compared a recurring migration issue across environments and took the evidence to Product Engineering for formal tracking. |
+| [Production support](https://arshhhad.github.io/Goat/#rollout) | Checked business access after rollout and documented follow-ups for the support team. |
 
----
+## Applied AI
 
-## About the Portfolio
+**[Upgrade Daily Brief](https://arshhhad.github.io/Goat/#brief)** brings email, Teams messages and calendar changes into a daily list of actions, blockers and meeting preparation. A person reviews the brief before acting. The interactive example uses fictional messages.
 
-This portfolio is designed to go beyond a traditional online résumé.
+**[Upgrade Impact Radar](https://arshhhad.github.io/Goat/#innovation)** is a hackathon prototype I designed to connect upgrade risks with focused validation scenarios.
 
-It presents how I approach complex enterprise work—creating clarity around ownership, dependencies, risks, validation and escalation while keeping delivery moving toward a successful outcome.
+## Running the portfolio
 
-The website brings together my:
+Open `index.html` in a browser with the `assets` folder and résumé beside it. For a local server, run the following command from the repository root and visit [localhost on port 8000](http://127.0.0.1:8000/).
 
-* Professional experience and career progression
-* Enterprise SaaS upgrade delivery work
-* Selected case studies and delivery outcomes
-* Core capabilities and areas of ownership
-* AI-assisted workflow and product-thinking initiatives
-* Direction toward solutions architecture
-
----
-
-## What I Do
-
-I currently work as a **Professional Services Consultant**, leading and coordinating enterprise SaaS upgrade engagements across planning, client communication, environment readiness, validation, UAT and production go-live.
-
-My work frequently involves:
-
-* End-to-end upgrade coordination
-* Client and stakeholder communication
-* Readiness and dependency management
-* Risk identification and escalation
-* UAT planning and validation
-* SSO, SAML and integration-impact coordination
-* Cross-functional collaboration with technical teams
-* Production deployment and post-go-live handover
-
----
-
-## Portfolio Highlights
-
-### Selected Work
-
-The portfolio includes concise case studies focused on judgment, delivery ownership and practical problem-solving rather than simply listing responsibilities.
-
-### Capabilities
-
-A transparent breakdown of:
-
-* What I independently own
-* What I coordinate and validate
-* What I am deliberately building toward
-
-### Innovation at Work
-
-The portfolio also presents practical innovation concepts connected to real delivery challenges, including:
-
-* **AI Upgrade Daily Brief** — an AI-assisted workflow for converting Outlook, Teams and Calendar activity into a structured operational summary
-* **Upgrade Impact Radar** — a prototype concept for identifying upgrade-risk areas and suggesting focused validation scenarios
-
-### Career Direction
-
-My long-term direction is toward broader **solutions architecture and solution ownership**, including architecture communication, solution scoping, estimation and technical trade-off decisions.
-
----
-
-## Built With
-
-* Semantic HTML5
-* Modern CSS
-* Vanilla JavaScript
-* Responsive web design
-* Accessible navigation and interactions
-* GitHub Pages
-
-No frontend framework or build process is required.
-
----
-
-## Run Locally
-
-Clone the repository:
-
-```bash
-git clone https://github.com/Arshhhad/Goat.git
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Enter the project directory:
+The site uses HTML, CSS and a small JavaScript file. Navigation, case studies, contact links and both example views remain available without JavaScript. All fonts, images and the résumé are served locally. There are no analytics scripts or third-party embeds.
 
-```bash
-cd Goat
-```
+## Publishing
 
-Open `index.html` directly in your browser, or run it using a local development server such as the VS Code Live Server extension.
+GitHub Pages serves the project at [arshhhad.github.io/Goat/](https://arshhhad.github.io/Goat/). Keep the project files together at the root of the Pages source. If the address changes, update the canonical and social tags, structured data, sitemap, sitemap reference, résumé and links in this README.
 
----
+The project’s [sitemap](https://arshhhad.github.io/Goat/sitemap.xml) lists the public page. Crawlers look for `robots.txt` at the domain root. The copy here documents the sitemap URL for that root file. A file under `/Goat/` cannot set rules for the host.
 
-## Project Structure
+## Credits
 
-```text
-Goat/
-├── index.html
-├── favicon.svg
-├── og-image.png
-├── robots.txt
-├── sitemap.xml
-├── .nojekyll
-└── README.md
-```
-
----
-
-## Design Direction
-
-The visual system combines:
-
-* Strong editorial typography
-* Structured enterprise storytelling
-* Clear information hierarchy
-* Responsive interactions
-* Focused motion and visual depth
-* A professional but human tone
-
-The objective is to communicate one central impression:
-
-> **He can handle serious responsibility—and people will enjoy working with him.**
-
----
-
-## Confidentiality
-
-This portfolio communicates professional experience, delivery approaches and outcomes at a high level.
-
-Confidential client information, credentials, proprietary implementation details and restricted company material are intentionally excluded.
-
----
-
-## Contact
-
-For professional opportunities, collaborations or conversations:
-
-* **Portfolio:** [arshhhad.github.io/Goat](https://arshhhad.github.io/Goat/)
-* **LinkedIn:** [Connect with me](https://www.linkedin.com/)
-* **Email:** [arshad.job255@gmail.com](mailto:arshad.job255@gmail.com)
-
----
-
-<div align="center">
-
-Designed and built by **Arshad Khan**
+Case studies are anonymised. The portfolio and photographs are personal materials. [DM Sans](assets/DM-Sans-OFL.txt) and [Fraunces](assets/Fraunces-OFL.txt) are included under the SIL Open Font License.
 
 © 2026 Arshad Khan
-
-</div>
