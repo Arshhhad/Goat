@@ -1,165 +1,60 @@
-<div align="center">
+# Arshad Khan — Ascent · Field Notes
 
-<img src="./og-image.png" alt="Arshad Khan — Enterprise SaaS Delivery Portfolio" width="100%" />
+I lead TeamConnect upgrades for enterprise legal teams at Mitratech. I work with clients to plan releases, test the workflows they rely on and decide when to go live.
 
-# Arshad Khan — Enterprise SaaS Delivery Portfolio
+[**Explore the portfolio**](https://arshhhad.github.io/Goat/) · [**See the design history**](https://arshhhad.github.io/Goat/evolution/) · [Résumé](./Arshad-Khan-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/arshad-khan-a5bb51229/) · [Email](mailto:arshad.job255@gmail.com)
 
-### Turning complex enterprise change into controlled delivery.
+[![A traveller crossing a bridge in the mountains](./og-image.png)](https://arshhhad.github.io/Goat/)
 
-A personal portfolio showcasing my experience in enterprise SaaS delivery, upgrade leadership, client advisory, validation, cross-functional coordination and practical AI-driven innovation.
+## Selected results
 
-[**View Live Portfolio →**](https://arshhhad.github.io/Goat/)
+- **15+ production go-lives** across TeamConnect 7.x and 8.0.
+- **Nine upgrades at once** with client IT, project managers, hosting, support and engineering.
+- **Two delivery teams** adopted my AI-assisted Upgrade Daily Brief.
 
-</div>
+I started in testing at Jio and moved into business analysis at Infosys before joining Mitratech. I was promoted to Professional Services Consultant I in August 2026. I’m working toward solutions architecture, with a focus on scoping, estimation and explaining technical trade-offs.
 
----
+## Explore the portfolio
 
-## About the Portfolio
+Choose **Overview** to see the results first. Choose **Start the crossing** for the guided route. Use the snowflake to change the weather or the motion control to pause movement. The page also respects the system preference for reduced motion.
 
-This portfolio is designed to go beyond a traditional online résumé.
+| Section | What to try |
+| --- | --- |
+| Mountain crossing | Visit the five checkpoints for examples of validation, risk, ownership, escalation and dependencies. |
+| Decision room | An invoice won’t save. Decide what to report about routing and approval. |
+| Project notebook | Open a case, expand the story and turn the page using the button, arrow keys or a horizontal swipe. |
+| Results | Choose a figure for the context behind it and a link to the relevant work. |
+| Career route | Select a stop from Jio through Mitratech to see how my responsibilities changed. |
+| My desk | Open the notebook, laptop or camera. Return with the back button or Escape. |
+| AI Upgrade Daily Brief | Build a sample brief and toggle the sign-in result to see the next action change. |
+| Upgrade Impact Radar | Choose sign-in, invoicing or search, then try a passing or failing test. |
 
-It presents how I approach complex enterprise work—creating clarity around ownership, dependencies, risks, validation and escalation while keeping delivery moving toward a successful outcome.
+The case studies omit client identities. The two project examples use fictional inputs and local rules. They do not connect to email, calendars, external AI services or client systems. The portfolio makes no network requests for fonts, artwork or scripts. Contact links open the visitor’s chosen app or browser.
 
-The website brings together my:
+## How this site evolved
 
-* Professional experience and career progression
-* Enterprise SaaS upgrade delivery work
-* Selected case studies and delivery outcomes
-* Core capabilities and areas of ownership
-* AI-assisted workflow and product-thinking initiatives
-* Direction toward solutions architecture
+The first portfolio described my responsibilities. With each revision I wanted to answer a more useful question for someone considering working with me. What would I do if a release was due on Friday and a key workflow failed on Thursday?
 
----
+The [four-stage gallery](https://arshhhad.github.io/Goat/evolution/) compares the [original portfolio](https://github.com/Arshhhad/Goat/tree/96aff193923484196b631d3fbdc089c55806a819), the [portrait layout](https://github.com/Arshhhad/Goat/tree/cc5007532b7f9d8ff373903d446f4056227b1d85), the first mountain prototype and the current Field Notes edition. The gallery uses screenshots so earlier drafts stay out of the live experience.
 
-## What I Do
+## Run locally
 
-I currently work as a **Professional Services Consultant**, leading and coordinating enterprise SaaS upgrade engagements across planning, client communication, environment readiness, validation, UAT and production go-live.
+Clone the repository and start a static server from its root.
 
-My work frequently involves:
-
-* End-to-end upgrade coordination
-* Client and stakeholder communication
-* Readiness and dependency management
-* Risk identification and escalation
-* UAT planning and validation
-* SSO, SAML and integration-impact coordination
-* Cross-functional collaboration with technical teams
-* Production deployment and post-go-live handover
-
----
-
-## Portfolio Highlights
-
-### Selected Work
-
-The portfolio includes concise case studies focused on judgment, delivery ownership and practical problem-solving rather than simply listing responsibilities.
-
-### Capabilities
-
-A transparent breakdown of:
-
-* What I independently own
-* What I coordinate and validate
-* What I am deliberately building toward
-
-### Innovation at Work
-
-The portfolio also presents practical innovation concepts connected to real delivery challenges, including:
-
-* **AI Upgrade Daily Brief** — an AI-assisted workflow for converting Outlook, Teams and Calendar activity into a structured operational summary
-* **Upgrade Impact Radar** — a prototype concept for identifying upgrade-risk areas and suggesting focused validation scenarios
-
-### Career Direction
-
-My long-term direction is toward broader **solutions architecture and solution ownership**, including architecture communication, solution scoping, estimation and technical trade-off decisions.
-
----
-
-## Built With
-
-* Semantic HTML5
-* Modern CSS
-* Vanilla JavaScript
-* Responsive web design
-* Accessible navigation and interactions
-* GitHub Pages
-
-No frontend framework or build process is required.
-
----
-
-## Run Locally
-
-Clone the repository:
-
-```bash
+```sh
 git clone https://github.com/Arshhhad/Goat.git
-```
-
-Enter the project directory:
-
-```bash
 cd Goat
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open `index.html` directly in your browser, or run it using a local development server such as the VS Code Live Server extension.
+Open [the portfolio](http://127.0.0.1:8000/) or [the gallery](http://127.0.0.1:8000/evolution/). The site runs in a browser without a build step. GitHub Pages publishes the root of `main`.
 
----
+## Working on the site
 
-## Project Structure
-
-```text
-Goat/
-├── index.html
-├── favicon.svg
-├── og-image.png
-├── robots.txt
-├── sitemap.xml
-├── .nojekyll
-└── README.md
-```
-
----
-
-## Design Direction
-
-The visual system combines:
-
-* Strong editorial typography
-* Structured enterprise storytelling
-* Clear information hierarchy
-* Responsive interactions
-* Focused motion and visual depth
-* A professional but human tone
-
-The objective is to communicate one central impression:
-
-> **He can handle serious responsibility—and people will enjoy working with him.**
-
----
-
-## Confidentiality
-
-This portfolio communicates professional experience, delivery approaches and outcomes at a high level.
-
-Confidential client information, credentials, proprietary implementation details and restricted company material are intentionally excluded.
-
----
-
-## Contact
-
-For professional opportunities, collaborations or conversations:
-
-* **Portfolio:** [arshhhad.github.io/Goat](https://arshhhad.github.io/Goat/)
-* **LinkedIn:** [Connect with me](https://www.linkedin.com/)
-* **Email:** [arshad.job255@gmail.com](mailto:arshad.job255@gmail.com)
-
----
-
-<div align="center">
-
-Designed and built by **Arshad Khan**
+- `index.html` contains the portfolio. `assets/portfolio.css` handles the layout, typography and responsive styles.
+- `assets/js/stories.js` holds the case studies and delivery examples. `portfolio.js` and `details.js` handle the controls, accessibility and sample workflows.
+- `assets/js/valley.js`, `art.js` and `scene.js` project the bridge, traveller, dominoes, mountain route and notebook pages with Canvas and CSS transforms.
+- `evolution/` contains the gallery and its four static previews.
+- [DM Sans](assets/DM-Sans-OFL.txt) and [Playfair Display](assets/Playfair-OFL.txt) are bundled under the SIL Open Font License.
 
 © 2026 Arshad Khan
-
-</div>

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>How this site evolved — Arshad Khan</title>
+<meta name="description" content="Compare four stages of Arshad Khan’s portfolio, from the original delivery diagram to an interactive notebook of real upgrade decisions.">
+<link rel="canonical" href="https://arshhhad.github.io/Goat/evolution/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How this site evolved — Arshad Khan">
+<meta property="og:description" content="Four stages of a portfolio, from a diagram to a mountain crossing.">
+<meta property="og:url" content="https://arshhhad.github.io/Goat/evolution/">
+<meta property="og:image" content="https://arshhhad.github.io/Goat/og-image.png">
+<style>
+@font-face{font-family:Display;src:url(../assets/PlayfairDisplay_400Regular.ttf);font-display:swap}
+@font-face{font-family:Display;src:url(../assets/PlayfairDisplay_400Regular_Italic.ttf);font-style:italic;font-display:swap}
+@font-face{font-family:Sans;src:url(../assets/DMSans_400Regular.ttf);font-display:swap}
+@font-face{font-family:Sans;src:url(../assets/DMSans_700Bold.ttf);font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+:root{--red:#93371f;--ink:#182d44;--line:#895c3d42;color:var(--ink);font:16px/1.52 Sans,Arial,sans-serif;background:#fdf8ef}
+body,p,h1,h2,figure{margin:0}
+body{min-height:100vh;background:linear-gradient(140deg,#fffdf7,#fcf2e3)}
+a,button,input{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;text-underline-offset:.28em}
+button{background:none;border:none;padding:0}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+header,main,footer{margin:auto;width:min(88%,1460px)}
+header,footer,.actions,.controls,.heading{display:flex;justify-content:space-between;gap:1em;align-items:center}
+header{height:78px;border-bottom:1px solid var(--line)}
+header a{text-decoration:none;font-size:.94rem;font-weight:bold}
+.brand,h1,h2{font:400 1em/1.07 Display,Georgia,serif;letter-spacing:-.035em}
+.brand{font-size:clamp(23px,2.1vw,34px);letter-spacing:-.045em}
+.brand:after{content:".";color:var(--red)}
+.heading{padding:clamp(32px,3.8vw,63px) 0 clamp(26px,3.2vw,53px);align-items:flex-end}
+h1{font-size:clamp(44px,5.35vw,94px);text-wrap:balance}
+em{color:var(--red)}
+.heading>p{font-size:clamp(16px,1.25vw,21px);max-width:34%;padding-bottom:.3em;text-wrap:pretty}
+article{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(260px,1fr);gap:5.25%;align-items:center}
+.visual{border:6px solid #fffefa;box-shadow:0 0 0 1px #754d2e30,0 18px 40px -18px #37200e4a}
+#screen{position:relative;aspect-ratio:1.6;overflow:hidden;background:#fbf3e6}
+#screen img{width:100%;height:100%;position:absolute;inset:0;display:block}
+#screen .later{clip-path:inset(0 0 0 var(--split,50%))}
+.divider{position:absolute;left:var(--split,50%);top:0;bottom:0;width:3px;background:var(--red);box-shadow:0 0 0 1px #fff;transform:translateX(-50%);pointer-events:none}
+.divider:after{content:"↔";position:absolute;top:50%;left:50%;display:grid;place-items:center;transform:translate(-50%,-50%);width:43px;height:43px;border-radius:50%;background:var(--red);color:white;font-size:24px;box-shadow:0 2px 6px #0003}
+#swipe{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:ew-resize;touch-action:pan-y}
+#screen:focus-within{outline:3px solid var(--red);outline-offset:-3px}
+.actions{margin:19px 0 0;font-size:.93em;min-height:44px}
+#compare{color:var(--red);font-weight:bold}
+#compare[aria-pressed=true]{text-decoration:underline}
+#open,footer a{font-weight:bold}
+.label{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--red);font-weight:bold;display:flex;align-items:center;gap:16px}
+.label:after{content:"";height:1px;flex:1;background:var(--line)}
+h2{font-size:clamp(32px,3.22vw,57px);margin:.53em 0 .58em;line-height:1.13;text-wrap:balance}
+#description{font-size:clamp(16px,1.3vw,22px);line-height:1.57;text-wrap:pretty}
+.controls{margin-top:clamp(18px,2vw,38px);border-top:1px solid var(--line);padding-top:14px}
+.controls button{min-height:44px;color:var(--red);font-weight:bold}
+.controls button:disabled{opacity:.47;cursor:default}
+nav{display:grid;gap:2.2vw;grid-template-columns:repeat(4,1fr);padding:clamp(30px,3vw,62px) 0 50px}
+nav a{display:flex;gap:14px;align-items:center;padding:16px 0;border-top:1px solid var(--line);font-size:clamp(15px,1.2vw,21px);font-weight:bold;text-decoration:none}
+nav a[aria-current=true],nav a:hover{color:var(--red);border-color:var(--red);box-shadow:0 -1px 0 currentColor}
+nav a img{display:block;width:35%;aspect-ratio:1.6;outline:1px solid var(--line)}
+nav small{display:block;text-transform:uppercase;font-size:11px;letter-spacing:.12em;margin-bottom:4px}
+footer{border-top:1px solid var(--line);padding:25px 0 42px;font-size:.94em}
+footer a{color:var(--red)}
+[hidden]{display:none!important}
+@media(max-width:980px){header,main,footer{width:90%}article{gap:4%;grid-template-columns:minmax(0,1.9fr) minmax(236px,1fr)}.heading>p{max-width:39%;font-size:15px}nav a{gap:9px}nav a img{width:31%}}
+@media(max-width:780px){header{height:65px}.heading{display:block;padding:29px 0 25px}.heading>p{max-width:34em;margin:14px 0 0;padding:0;font-size:16px}h1{font-size:clamp(38px,7.6vw,58px)}article{display:block}.actions{margin-top:9px;font-size:14px}.actions>*{padding:10px 0}.label{margin-top:20px}h2{margin:12px 0}.controls{padding-top:4px}.controls button{font-size:15px}nav{grid-template-columns:repeat(2,1fr);gap:6px 5vw;padding:13px 0 35px}nav a{font-size:14px}nav small{font-size:10px}footer{flex-wrap:wrap;font-size:14px}.visual{border-width:3px}.divider:after{height:35px;width:35px}#description{font-size:16px}}
+@media(max-width:420px){header a{font-size:13px}h1{font-size:10.7vw}.brand{font-size:22px}nav a img{width:30%}.actions{font-size:13px}.actions a{white-space:nowrap}nav a{gap:7px;font-size:13px}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="../">Arshad Khan</a><a href="../">← Back to portfolio</a></header>
+<main>
+<div class="heading"><h1>How this site <em>evolved.</em></h1><p>I wanted visitors to try a decision I’ve faced at work. It took a few drafts to get there.</p></div>
+<article>
+<figure><div class="visual"><div id="screen">
+<img id="shot" src="first.webp" alt="First portfolio with five connected points on a grid.">
+<img class="later" src="field-notes.webp" alt="The current portfolio with the snowy mountain crossing." hidden>
+<span class="divider" hidden></span><input id="swipe" type="range" min="0" max="100" value="50" aria-label="How much of the earlier design to show" hidden>
+</div></div>
+<figcaption class="actions"><button id="compare" aria-pressed="false" hidden>Compare with today ↔</button><a id="open" href="first.webp" target="_blank" rel="noopener">Full image ↗</a></figcaption>
+</figure>
+<div><div aria-live="polite" aria-atomic="true">
+<div class="label" id="number">01 / 04 &nbsp; Original</div><h2 id="title">Mapping the work.</h2>
+<p id="description">My first site put five parts of an upgrade on a diagram. You could see how I organised the work, but it was hard to tell what I’d do when a test failed.</p></div>
+<div class="controls" hidden><button id="prev" disabled>← Previous</button><button id="next">Next version →</button></div>
+</div>
+</article>
+<nav aria-label="Portfolio versions">
+<a href="first.webp" aria-current="true"><img src="first.webp" alt=""><span><small>01</small>Original</span></a>
+<a href="portrait.webp"><img src="portrait.webp" alt=""><span><small>02</small>Portrait</span></a>
+<a href="crossing.webp"><img src="crossing.webp" alt=""><span><small>03</small>The crossing</span></a>
+<a href="field-notes.webp"><img src="field-notes.webp" alt=""><span><small>04</small>Field Notes</span></a>
+</nav>
+</main>
+<footer><span>© 2026 Arshad Khan</span><a href="../">Explore Field Notes ↗</a></footer>
+<script>
+const find=q=>document.querySelector(q),items=Array.from(document.querySelectorAll('nav a'));
+const shot=find('#shot'),openImage=find('#open'),compare=find('#compare'),slider=find('#swipe'),screenBox=find('#screen');
+const versions=[
+ ['Original',find('#title').textContent,find('#description').textContent,shot.alt],
+ ['Portrait','Putting a face to the work.','I moved my role and results up front. In a few seconds you could see who I am, what TeamConnect is and how many releases I’d led. The stories still took some digging.','Portfolio with my portrait and three delivery figures across the opening screen.'],
+ ['The crossing','Giving the journey a shape.','A red bridge became the way into the portfolio. Each stop introduced a decision about risk, ownership or testing. The next step was to let visitors make a call themselves.','An early mountain scene with a red bridge over a green valley.'],
+ ['Field Notes','Your turn to decide.','An invoice won’t save. How many checks should I mark as failed? In the current version you can try that question, then open my notebook to see what I reported and why.','Field Notes with a snowy valley and bridge, a shorter introduction and the delivery figures.']
+];
+let current=0;
+function setSplit(){
+ const value=Number(slider.value);
+ screenBox.style.setProperty('--split',value+'%');
+ slider.setAttribute('aria-valuetext',value+'% '+versions[current][0]+', '+(100-value)+'% Field Notes');
+}
+function split(on){
+ for(const n of [find('.later'),find('.divider'),slider])n.hidden=!on;
+ compare.setAttribute('aria-pressed',String(on));
+ compare.textContent=on?'End comparison ×':current===3?'Try the decision →':'Compare with today ↔';
+ if(on){slider.value=50;setSplit();slider.focus({preventScroll:true})}
+}
+function show(i){
+ current=i;
+ const [name,title,description,alt]=versions[i];split(false);
+ shot.src=items[i].href;shot.alt=alt;openImage.href=shot.src;
+ find('#title').textContent=title;find('#description').textContent=description;
+ find('#number').textContent='0'+(i+1)+' / 04   '+name;
+ items.forEach((a,j)=>a.setAttribute('aria-current',i===j?'true':'false'));
+ find('#prev').disabled=i===0;find('#next').textContent=i<3?'Next version →':'Start again ↺';
+ if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&shot.animate)shot.animate([{opacity:.65},{opacity:1}],{duration:280,easing:'ease-out'});
+}
+find('.controls').hidden=compare.hidden=false;
+slider.oninput=setSplit;
+compare.onclick=()=>{if(current===3){location.href='../#decision';return}split(slider.hidden)};
+find('#prev').onclick=()=>show(Math.max(0,current-1));find('#next').onclick=()=>show((current+1)%4);
+items.forEach((a,i)=>a.addEventListener('click',e=>{
+ if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+ e.preventDefault();show(i);
+ if(screenBox.getBoundingClientRect().top<0)screenBox.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});
+}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!slider.hidden){split(false);compare.focus()}});
+</script>
+</body>
+</html>
